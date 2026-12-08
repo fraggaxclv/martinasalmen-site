@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ultrassom Dermatológico em Belo Horizonte | Dra. Martina Salmen</title>
 <link rel="canonical" href="https://martinasalmen.com.br/">
+<!-- Google tag (Ads). Consent Mode: nada é gravado sem o "Aceitar" do aviso de cookies -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+gtag('set','url_passthrough',true);
+try{if(localStorage.getItem('ms_cookies')==='sim')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted'});}catch(e){}
+gtag('js',new Date());gtag('config','AW-18622805593');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18622805593"></script>
 <meta name="google-site-verification" content="sgi2LbuE_4UFSQKGmC6qNGrSwBo2hYKYyKngXktaZqk">
 <meta name="description" content="Ultrassonografia dermatológica de alta frequência em BH: mapeamento de preenchedores, PMMA, nódulos e complicações. Exame realizado e laudado por médica radiologista (CRM-MG 70647 · RQE 56349).">
 <meta name="theme-color" content="#fce9dc">
@@ -432,6 +441,16 @@ body.reading .fig *{transition:none}
   .stat b{font-size:1.8rem}
   .stat > span{font-size:9px;letter-spacing:.12em}
 }
+/* ============ AVISO DE COOKIES ============ */
+.ck{position:fixed;left:20px;bottom:20px;z-index:60;max-width:420px;background:var(--cream);color:var(--ink);border:1px solid var(--areia);border-radius:14px;padding:14px 16px;box-shadow:0 14px 34px -12px rgba(91,59,36,.45);font-size:14px;line-height:1.5;display:none}
+.ck.show{display:block}
+.ck p{margin:0 0 10px}
+.ck a{color:var(--cobre)}
+.ck .ck__b{display:flex;gap:8px}
+.ck button{font:inherit;font-size:14px;border-radius:999px;padding:7px 16px;cursor:pointer;border:1px solid var(--cobre)}
+.ck .sim{background:var(--cobre);color:#fff}
+.ck .nao{background:transparent;color:var(--cobre)}
+@media (max-width:860px){.ck{left:12px;right:84px;bottom:14px;max-width:none}}
 </style>
 </head>
 <body>
@@ -959,7 +978,7 @@ body.reading .fig *{transition:none}
     </div>
     <details id="privacidade">
       <summary>Política de privacidade</summary>
-      <p>Este site não armazena dados nem usa cookies de rastreamento. O formulário apenas monta uma mensagem e abre o seu WhatsApp; nenhuma informação é enviada a servidores deste site. Os dados compartilhados pelo WhatsApp (nome e número) são usados exclusivamente para o contato sobre o agendamento, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018), e não são repassados a terceiros. Não solicitamos dados de saúde por mensagem. Para pedir a exclusão de uma conversa, basta solicitar no próprio canal.</p>
+      <p>Este site não armazena dados. Só com a sua permissão (botão "Aceitar" do aviso de cookies), usa cookies do Google Ads para medir se um clique no WhatsApp veio de um anúncio; se você recusar, nenhum cookie de anúncio é gravado. O conteúdo da conversa nunca é lido nem enviado ao Google. O formulário apenas monta uma mensagem e abre o seu WhatsApp; nenhuma informação é enviada a servidores deste site. Os dados compartilhados pelo WhatsApp (nome e número) são usados exclusivamente para o contato sobre o agendamento, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018), e não são repassados a terceiros. Não solicitamos dados de saúde por mensagem. Para pedir a exclusão de uma conversa, basta solicitar no próprio canal.</p>
     </details>
     <div class="refs">
       <div class="k">Referências citadas</div>
@@ -979,6 +998,10 @@ body.reading .fig *{transition:none}
   </div>
 </footer>
 
+<div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies">
+  <p>Com a sua permissão, usamos cookies do Google para saber se os anúncios trazem contatos. <a href="#privacidade">Política de privacidade</a></p>
+  <div class="ck__b"><button type="button" class="sim" id="ckSim">Aceitar</button><button type="button" class="nao" id="ckNao">Recusar</button></div>
+</div>
 <a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
   <span>Falar pelo WhatsApp</span>
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.55.12.17 1.74 2.65 4.2 3.72.59.25 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
@@ -1127,6 +1150,23 @@ body.reading .fig *{transition:none}
     this.value = o;
   });
 
+  /* ===== aviso de cookies + conversões do Google Ads ===== */
+  var ck = $('#ck'), salvo = null;
+  try { salvo = localStorage.getItem('ms_cookies'); } catch(e){}
+  if (!salvo) ck.classList.add('show');
+  var escolhe = function(v){
+    try { localStorage.setItem('ms_cookies', v); } catch(e){}
+    if (v === 'sim' && window.gtag) gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted'});
+    ck.classList.remove('show');
+  };
+  $('#ckSim').addEventListener('click', function(){ escolhe('sim'); });
+  $('#ckNao').addEventListener('click', function(){ escolhe('nao'); });
+  var conv = function(st){ if (window.gtag) gtag('event','conversion',{send_to: st, transport_type:'beacon'}); };
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest && ev.target.closest('a[href^="https://wa.me/"]');
+    if (a && a.id !== 'formOkLink') conv('AW-18622805593/HBbaCKbi9McdENnshbBF');
+  }, true);
+
   /* ===== formulário → wa.me (nada é guardado) ===== */
   var form = $('#form');
   form.addEventListener('submit', function(ev){
@@ -1146,6 +1186,7 @@ body.reading .fig *{transition:none}
       'Sou: ' + quem;
     var url = waUrl(msg);
     var ok = $('#formOk'); $('#formOkLink').href = url; ok.classList.add('show');
+    conv('AW-18622805593/whh4CKni9McdENnshbBF');
     var w = window.open(url, '_blank', 'noopener');
     if (!w) window.location.href = url;
   });
